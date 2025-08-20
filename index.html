@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Pizza Page by Anna </title>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css">
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+
+    <header class="header">
+        <section class="flex">
+
+            <a href="#home" class="logo"> Annario's Pizza </a>
+
+            <nav class="navbar">
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#menu">Menu</a>
+                <a href="#order">Order</a>
+            </nav>
+
+            <div class="icons">
+                <div id="menu-btn" class="fas fa-bars"></div>
+                <div id="user-btn" class="fas fa-users"></div>
+                <div id="order-btn" class="fas fa-box"></div>
+                <div id="cart-btn" class="fas fa-shopping-cart"><span>(4)</span></div>
+
+            </div>
+
+        </section>
+
+    </header>
+
+    <div class="user-account">
+
+       <section>
+
+         <div id="close-account"><span>Close</span></div>
+
+        <div class="user">
+            <p> <span> You are not logged in :( </span> </p>
+        </div>
+
+        <div class="display-orders">
+        <p> Pizza 1 <span> ( $3/-   x 2 )</span></p>
+        <p> Pizza 3 <span> ( $2/-   x 3 )</span></p>
+        <p> Pizza 6 <span> ( $4/-   x 2 )</span></p>
+        <p> Pizza 7 <span> ( $2/-   x 1 )</span></p>
+        </div>
+
+    <div class="flex">
+
+        <form action="" method="post">
+            <h3>Login Now</h3>
+            <input type="email" name="email" required class="box" placeholder="Enter Your Email" maxlength="50">
+            <input type="password" name="pass" required class="box" placeholder="Enter Your Password" maxlength="20">
+            <input type="submit" value="Login Now" name="login" class="btn">
+        </form>
+
+         <form action="" method="post">
+            <h3>Register Now</h3>
+            <input type="text" name="name" required class="box" placeholder="Enter Your Name" maxlength="20">
+            <input type="email" name="email" required class="box" placeholder="Enter Your Email" maxlength="50">
+            <input type="password" name="pass" required class="box" placeholder="Enter Your Password" maxlength="20">
+            <input type="password" name="cpass" required class="box" placeholder="Confirm Your Password" maxlength="20">
+            <input type="submit" value="Register Now" name="register" class="btn">
+        </form>
+
+    </div>
+
+       </section>
+
+    </div>
+
+<div class="my-orders">
+
+    <section>
+
+         <div id="close-orders"><span>Close</span></div>
+         <h3 class="title"> My Orders </h3>
+
+         <div class="box">
+            <p> Placed on : <span> 27/03/2025</span></p>
+            <p> Name :<span> Ruwaida Afroj Ahona </span> </p>
+            <p> Number : <span> 1234567890 </span></p>
+            <p> Address : <span> A3, Jahanara Villa, Lalkhan Bazar, Bagghona, Chattogram, Bangladesh </span></p>
+            <p> Payment Method : <span> Cash On Delievery </span></p>
+            <p> Your Orders : <span> Pizza 1 ( $3/-   x 2 ), Pizza 3  ( $2/-   x 3 ), Pizza 6  ( $4/-   x 2 ), Pizza 7  ( $2/-   x 1 )</span></p>
+            <p> Total Price : <span> $22/- </span></p>
+            <p> Payment Status : <span style="color: var(--red);"> Pending </span></p>
+         </div>
+
+
+         <div class="box">
+            <p> Placed on : <span> 27/03/2025</span></p>
+            <p> Name :<span> Ruwaida Afroj Ahona </span> </p>
+            <p> Number : <span> 1234567890 </span></p>
+            <p> Address : <span> A3, Jahanara Villa, Lalkhan Bazar, Bagghona, Chattogram, Bangladesh </span></p>
+            <p> Payment Method : <span> Cash On Delievery </span></p>
+            <p> Your Orders : <span> Pizza 1 ( $3/-   x 2 ), Pizza 3  ( $2/-   x 3 ), Pizza 6  ( $4/-   x 2 ), Pizza 7  ( $2/-   x 1 )</span></p>
+            <p> Total Price : <span> $22/- </span></p>
+            <p> Payment Status : <span style="color: var(--red);"> Pending </span></p>
+         </div>
+
+    </section>
+
+</div>
+
+<div class="shopping-cart">
+    <section>
+         <div id="close-cart"><span>Close</span></div>
+
+         <div class="box">
+            <a href="#" class="fas fa-times"></a>
+            <img src="pizza-1.png">
+            <div class="content">
+                <p>
+                    Pizza-1 <span> ( $3/-   x 2 ) </span>
+                </p>
+                <form action="" method="post">
+                    <input type="number" class="qty" name="qty" min="1" value="2" max="100">
+                    <button type="submit" class="fas fa-edit" name="update_qty"></button>
+                </form>
+            </div>
+         </div>
+
+          <div class="box">
+            <a href="#" class="fas fa-times"></a>
+            <img src="pizza-3.png">
+            <div class="content">
+                <p>
+                    Pizza-3 <span> ( $2/-   x 3 ) </span>
+                </p>
+                <form action="" method="post">
+                    <input type="number" class="qty" name="qty" min="1" value="3" max="100">
+                    <button type="submit" class="fas fa-edit" name="update_qty"></button>
+                </form>
+            </div>
+         </div>
+
+          <div class="box">
+            <a href="#" class="fas fa-times"></a>
+            <img src="pizza-6.png">
+            <div class="content">
+                <p>
+                    Pizza-6 <span> ( $4/-   x 2 ) </span>
+                </p>
+                <form action="" method="post">
+                    <input type="number" class="qty" name="qty" min="1" value="2" max="100">
+                    <button type="submit" class="fas fa-edit" name="update_qty"></button>
+                </form>
+            </div>
+         </div>
+
+          <div class="box">
+            <a href="#" class="fas fa-times"></a>
+            <img src="pizza-7.png">
+            <div class="content">
+                <p>
+                    Pizza-7 <span> ( $2/-   x 1 ) </span>
+                </p>
+                <form action="" method="post">
+                    <input type="number" class="qty" name="qty" min="1" value="1" max="100">
+                    <button type="submit" class="fas fa-edit" name="update_qty"></button>
+                </form>
+            </div>
+         </div>
+
+         <a href="#order" class="btn">Order Now</a>
+
+
+    </section>
+</div>
+
+<div class="home-bg">
+    <section class="home" id="home">
+        <div class="slide-container">
+
+            <div class="slide active">
+                <div class="image">
+                    <img src="pizza-4.png">
+                </div>
+                <div class="content">
+                    <h3>Pepperoni Pizza</h3>
+                    <div class="fas fa-angle-left" onclick="prev()"></div>
+                    <div class="fas fa-angle-right" onclick="next()"></div>
+                </div>
+            </div>
+
+             <div class="slide">
+                <div class="image">
+                    <img src="pizza-1.png">
+                </div>
+                <div class="content">
+                    <h3>Tomato Pizza</h3>
+                    <div class="fas fa-angle-left" onclick="prev()"></div>
+                    <div class="fas fa-angle-right" onclick="next()"></div>
+                </div>
+            </div>
+
+             <div class="slide">
+                <div class="image">
+                    <img src="pizza-7.png">
+                </div>
+                <div class="content">
+                    <h3>Combo Pizza</h3>
+                    <div class="fas fa-angle-left" onclick="prev()"></div>
+                    <div class="fas fa-angle-right" onclick="next()"></div>
+                </div>
+            </div>
+
+
+        </div>
+    </section>
+</div>
+
+<section class="about" id="about">
+
+    <h1 class="heading">About Us</h1>
+
+    <div class="box-container">
+
+    <div class="box">
+        <img src="about-1.svg">
+        <h3>Made With Love</h3>
+        <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Asperiores soluta doloribus earum voluptatibus reprehenderit laborum nesciunt impedit incidunt porro omnis!</p>
+        <a href="#menu" class="btn">Menu</a>
+    </div>
+
+    <div class="box">
+        <img src="about-2.svg">
+        <h3>30 mins Delievery</h3>
+        <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Asperiores soluta doloribus earum voluptatibus reprehenderit laborum nesciunt impedit incidunt porro omnis!</p>
+        <a href="#menu" class="btn">Menu</a>
+    </div>
+
+    <div class="box">
+        <img src="about-3.svg">
+        <h3>Share With Friends</h3>
+        <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Asperiores soluta doloribus earum voluptatibus reprehenderit laborum nesciunt impedit incidunt porro omnis!</p>
+        <a href="#menu" class="btn">Menu</a>
+    </div>
+
+</div>
+
+</section>
+
+<section id="menu" class="menu">
+
+    <h1 class="heading">Menu</h1>
+    <div class="box-container">
+        <div class="box">
+            <div class="price">$<span>2</span>/-</div>
+            <img src="pizza-1.png">
+        <div class="name">Pizza-1</div>
+        <form action="" method="post">
+            <input type="number" min="1" max="100" value="1" class="qty" name="qty">
+            <input type="submit" value="Add to cart" name="add_to_cart" class="btn">
+        </form>
+        </div>
+
+        <div class="box">
+            <div class="price">$<span>3</span>/-</div>
+            <img src="pizza-2.png">
+        <div class="name">Pizza-2</div>
+        <form action="" method="post">
+            <input type="number" min="1" max="100" value="1" class="qty" name="qty">
+            <input type="submit" value="Add to cart" name="add_to_cart" class="btn">
+        </form>
+        </div>
+
+        <div class="box">
+            <div class="price">$<span>4</span>/-</div>
+            <img src="pizza-3.png">
+        <div class="name">Pizza-3</div>
+        <form action="" method="post">
+            <input type="number" min="1" max="100" value="1" class="qty" name="qty">
+            <input type="submit" value="Add to cart" name="add_to_cart" class="btn">
+        </form>
+        </div>
+
+        <div class="box">
+            <div class="price">$<span>5</span>/-</div>
+            <img src="pizza-4.png">
+        <div class="name">Pizza-4</div>
+        <form action="" method="post">
+            <input type="number" min="1" max="100" value="1" class="qty" name="qty">
+            <input type="submit" value="Add to cart" name="add_to_cart" class="btn">
+        </form>
+        </div>
+
+        <div class="box">
+            <div class="price">$<span>3</span>/-</div>
+            <img src="pizza-5.png">
+        <div class="name">Pizza-5</div>
+        <form action="" method="post">
+            <input type="number" min="1" max="100" value="1" class="qty" name="qty">
+            <input type="submit" value="Add to cart" name="add_to_cart" class="btn">
+        </form>
+        </div>
+
+        <div class="box">
+            <div class="price">$<span>4</span>/-</div>
+            <img src="pizza-6.png">
+        <div class="name">Pizza-6</div>
+        <form action="" method="post">
+            <input type="number" min="1" max="100" value="1" class="qty" name="qty">
+            <input type="submit" value="Add to cart" name="add_to_cart" class="btn">
+        </form>
+        </div>
+
+        <div class="box">
+            <div class="price">$<span>3</span>/-</div>
+            <img src="pizza-7.png">
+        <div class="name">Pizza-7</div>
+        <form action="" method="post">
+            <input type="number" min="1" max="100" value="1" class="qty" name="qty">
+            <input type="submit" value="Add to cart" name="add_to_cart" class="btn">
+        </form>
+        </div>
+
+        <div class="box">
+            <div class="price">$<span>2</span>/-</div>
+            <img src="pizza-8.png">
+        <div class="name">Pizza-8</div>
+        <form action="" method="post">
+            <input type="number" min="1" max="100" value="1" class="qty" name="qty">
+            <input type="submit" value="Add to cart" name="add_to_cart" class="btn">
+        </form>
+        </div>
+
+        <div class="box">
+            <div class="price">$<span>1</span>/-</div>
+            <img src="pizza-9.png">
+        <div class="name">Pizza-9</div>
+        <form action="" method="post">
+            <input type="number" min="1" max="100" value="1" class="qty" name="qty">
+            <input type="submit" value="Add to cart" name="add_to_cart" class="btn">
+        </form>
+        </div>
+
+
+    </div>
+</section>
+
+<section class="order" id="order">
+    <h1 class="heading">Order Now</h1>
+    <form action="" method="post">
+        <div class="display-orders">
+        <p> Pizza 1 <span> ( $3/-   x 2 )</span></p>
+        <p> Pizza 3 <span> ( $2/-   x 3 )</span></p>
+        <p> Pizza 6 <span> ( $4/-   x 2 )</span></p>
+        <p> Pizza 7 <span> ( $2/-   x 1 )</span></p>
+        </div>
+        <div class="flex">
+            <div class="inputBox">
+            <span>Your Name : </span>
+            <input type="text" name="name" class="box" required placeholder="Enter your name" maxlength="20">
+        </div>
+
+            <div class="inputBox">
+            <span>Your Number : </span>
+            <input type="Number" name="Number" class="box" required placeholder="Enter your number" min="0">
+        </div>
+    <div class="inputBox">
+        <span> Payment Method </span>
+        <select name="method" class="box">
+            <option value="cash on delievery">Cash on delievery</option>
+            <option value="credit card">Credit Card</option>
+            <option value="paytm">PayTM</option>
+            <option value="paypal">PayPal</option>
+        </select>
+    </div>
+     <div class="inputBox">
+            <span>Address line 1 : </span>
+            <input type="text" name="flat" class="box" required placeholder="e.g. flat no. 07" maxlength="50">
+        </div>
+         <div class="inputBox">
+            <span>Address line 2 : </span>
+            <input type="text" name="street" class="box" required placeholder="e.g. Chandmari Street" maxlength="20">
+        </div>
+
+        <div class="inputBox">
+            <span>Pin Code : </span>
+            <input type="number" name="pin_code" class="box" required placeholder="e.g. 123456" maxlength="20">
+        </div>
+        </div>
+        <input type="submit" value="Order Now" class="btn" name="order">
+    </form>
+</section>
+
+<section class="footer">
+    <div class="box-container">
+        <div class="box">
+            <i class="fas fa-phone"></i>
+            <h3>Phone Number</h3>
+            <p>+123-456-7890</p>
+             <p>+111-456-7890</p>
+              <p>+222-456-7890</p>
+        </div>
+
+        <div class="box">
+            <i class="fas fa-map-marker-alt"></i>
+            <h3>Our Address</h3>
+            <p>Lalkhan Bazar, Chattogram</p>
+        </div>
+
+          <div class="box">
+            <i class="fas fa-clock"></i>
+            <h3>Opening hours</h3>
+            <p>9 AM to PM</p>
+        </div>
+
+        <div class="box">
+            <i class="fas fa-envelope"></i>
+            <h3>Email Address</h3>
+            <p>ruwaidaafroj3@gmail.com</p>
+             <p>anna5555@gmail.com</p>
+              <p>ahona028@gmail.com</p>
+        </div>
+
+        <div class="credit">
+            &copy; copyright @ 2025 by <span> AnnaDevMode :p</span> | all rights reserved 
+        </div>
+    </div>
+</section>
+
+
+    <script src="script.js"></script>
+</body>
+</html>
